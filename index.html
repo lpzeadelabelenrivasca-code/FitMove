@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitMove - Tu tienda de ropa deportiva</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <!-- Logo -->
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">FitMove</span>
+            </div>
+            
+            <!-- Enlaces de navegación -->
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#productos" class="nav-link">Tienda</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">Entrena con Estilo</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                Ropa deportiva de alta calidad para alcanzar tus objetivos
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                <button class="btn btn-primary" onclick="scrollToProductos()">Comprar Ahora</button>
+                <button class="btn btn-secondary">Explorar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRODUCTOS DESTACADOS ==================== -->
+    <section class="productos" id="productos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Productos Destacados</h2>
+                <p class="section-subtitle">Descubre nuestras prendas más populares</p>
+            </div>
+
+            <!-- Grid de productos -->
+            <div class="productos-grid">
+                <!-- Producto 1 -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop" alt="Camiseta deportiva">
+                        <span class="product-badge">Nuevo</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Camiseta Running Pro</h3>
+                        <p class="product-description">Tela transpirable y cómoda</p>
+                        <div class="product-footer">
+                            <span class="product-price">$49.99</span>
+                            <button class="btn-add-cart" title="Agregar al carrito">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-image">
+                        <img src="https://www.atmosmovement.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_atmos/default/dw7cf698ef/images/hi-res/Lookbok_Renombradas/Pantalones-Para-Mujer-31070042-9909_1.jpg?sw=600&sh=720" alt="Pantalones deportivos">
+                        <span class="product-badge" style="background-color: #e74c3c;">Oferta</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pantalones Flex Motion</h3>
+                        <p class="product-description">Ajuste perfecto con elasticidad</p>
+                        <div class="product-footer">
+                            <span class="product-price">$79.99</span>
+                            <button class="btn-add-cart" title="Agregar al carrito">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Zapatillas deportivas">
+                        <span class="product-badge" style="background-color: #27ae60;">Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Zapatillas Elite Sport</h3>
+                        <p class="product-description">Soporte y amortiguación superior</p>
+                        <div class="product-footer">
+                            <span class="product-price">$129.99</span>
+                            <button class="btn-add-cart" title="Agregar al carrito">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=500&fit=crop" alt="Chaqueta deportiva">
+                        <span class="product-badge">Popular</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chaqueta Windproof</h3>
+                        <p class="product-description">Protección contra el viento y lluvia</p>
+                        <div class="product-footer">
+                            <span class="product-price">$99.99</span>
+                            <button class="btn-add-cart" title="Agregar al carrito">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop" alt="Gafas deportivas">
+                        <span class="product-badge" style="background-color: #f39c12;">Trending</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Gafas Performance</h3>
+                        <p class="product-description">Lentes polarizadas UV 100%</p>
+                        <div class="product-footer">
+                            <span class="product-price">$89.99</span>
+                            <button class="btn-add-cart" title="Agregar al carrito">🛒</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a" alt="Reloj deportivo">
+                        <span class="product-badge">Premium</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smartwatch Athlete</h3>
+                        <p class="product-description">Monitoreo de salud y GPS</p>
+                        <div class="product-footer">
+                            <span class="product-price">$199.99</span>
+                            <button class="btn-add-cart" title="Agregar al carrito">🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN DE CONTACTO ==================== -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿Preguntas?</h2>
+                <p class="section-subtitle">Contáctanos y te ayudaremos</p>
+            </div>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@fit.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Calle Principal 123, Ciudad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 SportStyle. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="js/script.js"></script>
+</body>
+</html>
